@@ -1,7 +1,7 @@
 import os
 import shutil
 
-YEAR = "2023"
+YEAR = "2026"
 
 os.makedirs(YEAR)
 os.chdir(YEAR)
